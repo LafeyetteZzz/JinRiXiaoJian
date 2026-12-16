@@ -1,0 +1,9 @@
+/checks/
+/README预览.html
+/output/
+*.exe
+*.zip
+*.log
+plan.json*
+*.bak
+*.tmp
