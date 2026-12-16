@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="306" viewBox="0 0 1120 306">
+<title>今日小笺 · Windows 桌面便签</title>
+<defs>
+  <linearGradient id="sky" x2=".95" y2=".55"><stop stop-color="#e3eeff"/><stop offset="1" stop-color="#f0faff"/></linearGradient>
+  <clipPath id="frame"><rect width="1120" height="306" rx="30"/></clipPath>
+  <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#789fe1" opacity=".22"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1120" height="306" fill="url(#sky)"/>
+  <rect width="1120" height="306" fill="url(#dots)"/>
+  <circle cx="969" cy="110" r="63" fill="#ffdf97"/>
+  <path fill="#d0e7ff" d="M0 229Q94 211 242 268T602 252Q790 158 899 200T1120 166V306H0Z"/>
+  <path fill="#a9d2ff" d="M0 277Q102 242 215 288T540 306Q692 194 853 252T1120 205V306H0Z"/>
+  <path fill="#84b6f2" d="M703 306Q847 238 947 266T1120 253V306Z"/>
+  <g transform="translate(78 87)"><rect x="3" y="3" width="114" height="114" rx="29" fill="#75adf8"/>
+<rect x="21" y="21" width="78" height="79" rx="15" fill="white"/>
+<path d="M38 61l16 15 30-32" stroke="#397bd5" stroke-width="10" stroke-linejoin="round" fill="none"/></g>
+  <g fill="#203a62" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="228" y="148" font-size="63" font-weight="700" letter-spacing="4">今日小笺</text>
+    <text x="232" y="193" font-size="22" fill="#41638d" letter-spacing="2">把今天的计划，贴在桌面上。</text>
+  </g>
+  <path d="M538 200C701 255 750 89 669 116C590 143 736 258 842 104" stroke="#639be7" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10" fill="none"/>
+  <g transform="translate(797 41) rotate(-9 84 55)">
+    <path fill="#4587df" d="M0 46L182 0 53 120 48 73Z"/>
+    <path fill="#fff" d="M0 46L182 0 48 73Z"/>
+    <path fill="#9fc7ff" d="M48 73L182 0 61 86 53 120Z"/>
+    <path fill="#639ff2" d="M61 86L182 0 107 128Z"/>
+  </g>
+  <path fill="white" d="M905 196a19 19 0 0 1 19-19 32 32 0 0 1 60 1 19 19 0 0 1 25 18zM697 80a14 14 0 0 1 15-14 22 22 0 0 1 42 1 13 13 0 0 1 18 13z"/>
+</g></svg>
